@@ -1,6 +1,6 @@
-# crus-t
+# crust-score
 
-A reference implementation of **CRUS-T**: a normalized, programmatically
+A reference implementation of **CRUS-T score**: a normalized, programmatically
 computable runtime reliability score for agentic AI, from
 
 > Satyaki Ghosh Dastidar, *Proportionate Governance in Practice: An
