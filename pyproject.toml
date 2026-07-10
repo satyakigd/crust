@@ -3,7 +3,7 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "crus-t"
+name = "crust-score"
 version = "0.1.0"
 description = "CRUS-T: a normalized, programmatically computable runtime reliability score for agentic AI, per Ghosh Dastidar, 'Proportionate Governance in Practice'."
 readme = "README.md"
