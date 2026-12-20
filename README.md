@@ -7,7 +7,7 @@ computable runtime reliability score for agentic AI, from
 > IDEA–CRUS-T Framework for Risk-Tiered, Runtime-Governed AI Systems in
 > Financial Services*. Preprint, 2026.
 
-Maintained by [AI Risk Consulting](https://airisk-consulting.com).
+Maintained by [AI Risk Corner](https://airiskcorner.com).
 
 CRUS-T scores an AI capability or execution trajectory on four dimensions —
 **C**onsistency, **R**obustness, **U**ncertainty awareness, and **S**afety —
@@ -178,15 +178,14 @@ If you use CRUS-T in published work or an internal governance standard:
 
 ## About
 
-CRUS-T is developed and maintained by Satyaki Ghosh Dastidar at
-[AI Risk Consulting](https://airisk-consulting.com), which works with banks,
-fintechs and other regulated institutions on AI and model risk governance.
+CRUS-T is developed and maintained by Satyaki Ghosh Dastidar and published
+through [AI Risk Corner](https://airiskcorner.com), a research site on AI and
+model risk governance in financial services.
 
 The score is also under review as a submission to the
 [NIST AI Metrology Center](https://github.com/usnistgov/ai-metrology-submissions/pull/9).
 
-Questions about applying this in a regulated environment:
-info@airisk-consulting.com
+Questions and feedback: info@airiskcorner.com
 
 ## License
 
