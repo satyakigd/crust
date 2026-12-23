@@ -87,7 +87,7 @@ from .primitives import clip01, geomean, harmonic_mean, q_exp, trapezoid
 from .run import RunScore, make_run_score
 from .score import composite
 
-__version__ = "0.1.0"
+__version__ = "0.1.3"
 
 __all__ = [
     "__version__",

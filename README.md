@@ -29,7 +29,7 @@ continue to hold in production.
 
 ## Status
 
-Early (`0.1.0`). The math is unit-tested against the paper's equations and
+Early (`0.1.3`). The math is unit-tested against the paper's equations and
 against the worked example in Appendix C. The weights, tolerances, and
 thresholds you configure are governance parameters, not statistical
 defaults — see [Governance parameters](#governance-parameters) below

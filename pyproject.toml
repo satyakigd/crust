@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "crust-score"
-version = "0.1.0"
+version = "0.1.3"
 description = "CRUS-T: a normalized, programmatically computable runtime reliability score for agentic AI, per Ghosh Dastidar, 'Proportionate Governance in Practice'."
 readme = "README.md"
 requires-python = ">=3.10"
